@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:12:12.226Z",
+  "generatedAt": "2026-12-07T22:39:02.758Z",
   "session": 2026,
   "sessionLabel": "2026–2027",
   "sourceName": "New Jersey Legislature",
@@ -7,7 +7,7 @@
   "sourceBillsUrl": "https://www.njleg.state.nj.us/bill-search",
   "legislatorCount": 120,
   "districtCount": 40,
-  "billCount": 11594,
+  "billCount": 11696,
   "partyCounts": {
     "D": 82,
     "R": 38

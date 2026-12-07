@@ -2918,10 +2918,10 @@
   "A425": {
     "bill": "A425",
     "stage": "floor",
-    "statusCode": "SHH",
+    "statusCode": "2RS",
     "committeeCode": "SHH",
-    "lastAction": "R/S REF SHH",
-    "lastActionDate": "2026-11-23",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A426": {
@@ -6239,10 +6239,10 @@
   "A794": {
     "bill": "A794",
     "stage": "floor",
-    "statusCode": "PBH",
+    "statusCode": "R/A",
     "committeeCode": "SSG",
-    "lastAction": "PS PBH",
-    "lastActionDate": "2026-10-22",
+    "lastAction": "CV R/A",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "A795": {
@@ -7372,11 +7372,11 @@
   },
   "A920": {
     "bill": "A920",
-    "stage": "committee",
-    "statusCode": "AHE",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AHE",
-    "lastAction": "INT 1RA REF AHE",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A921": {
@@ -8578,11 +8578,11 @@
   },
   "A1054": {
     "bill": "A1054",
-    "stage": "committee",
-    "statusCode": "ATU",
-    "committeeCode": "ATU",
-    "lastAction": "INT 1RA REF ATU",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A1055": {
@@ -8785,11 +8785,11 @@
   },
   "A1077": {
     "bill": "A1077",
-    "stage": "committee",
-    "statusCode": "ACE",
-    "committeeCode": "ACE",
-    "lastAction": "INT 1RA REF ACE",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A1078": {
@@ -9487,11 +9487,11 @@
   },
   "A1155": {
     "bill": "A1155",
-    "stage": "committee",
-    "statusCode": "AHE",
-    "committeeCode": "AHE",
-    "lastAction": "INT 1RA REF AHE",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A1156": {
@@ -12466,11 +12466,11 @@
   },
   "A1486": {
     "bill": "A1486",
-    "stage": "committee",
+    "stage": "reported",
     "statusCode": "AST",
     "committeeCode": "AST",
-    "lastAction": "INT 1RA REF AST",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "REP REF AST",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A1487": {
@@ -12691,11 +12691,11 @@
   },
   "A1511": {
     "bill": "A1511",
-    "stage": "floor",
-    "statusCode": "2RA",
+    "stage": "reported",
+    "statusCode": "AAP",
     "committeeCode": "AAP",
-    "lastAction": "REP 2RA",
-    "lastActionDate": "2026-09-17",
+    "lastAction": "RCM AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A1512": {
@@ -13952,10 +13952,10 @@
   "A1651": {
     "bill": "A1651",
     "stage": "reported",
-    "statusCode": "ACE",
-    "committeeCode": "ACE",
-    "lastAction": "REP REF ACE",
-    "lastActionDate": "2026-02-12",
+    "statusCode": "AEN",
+    "committeeCode": "AEN",
+    "lastAction": "REP/ACA REF AEN",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A1652": {
@@ -13969,11 +13969,11 @@
   },
   "A1653": {
     "bill": "A1653",
-    "stage": "committee",
-    "statusCode": "ARP",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ARP",
-    "lastAction": "INT 1RA REF ARP",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A1654": {
@@ -14986,11 +14986,11 @@
   },
   "A1766": {
     "bill": "A1766",
-    "stage": "committee",
-    "statusCode": "AHO",
-    "committeeCode": "AHO",
-    "lastAction": "INT 1RA REF AHO",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A1767": {
@@ -16624,11 +16624,11 @@
   },
   "A1948": {
     "bill": "A1948",
-    "stage": "committee",
-    "statusCode": "APS",
-    "committeeCode": "APS",
-    "lastAction": "INT 1RA REF APS",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A1949": {
@@ -19712,10 +19712,10 @@
   "A2291": {
     "bill": "A2291",
     "stage": "reported",
-    "statusCode": "APS",
-    "committeeCode": "APS",
-    "lastAction": "REP REF APS",
-    "lastActionDate": "2026-06-18",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A2292": {
@@ -22735,11 +22735,11 @@
   },
   "A2627": {
     "bill": "A2627",
-    "stage": "committee",
-    "statusCode": "AHO",
-    "committeeCode": "AHO",
-    "lastAction": "INT 1RA REF AHO",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A2628": {
@@ -28054,11 +28054,11 @@
   },
   "A3218": {
     "bill": "A3218",
-    "stage": "committee",
-    "statusCode": "AHI",
-    "committeeCode": "AHI",
-    "lastAction": "INT 1RA REF AHI",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AJU",
+    "committeeCode": "AJU",
+    "lastAction": "REP/ACA REF AJU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A3219": {
@@ -28405,11 +28405,11 @@
   },
   "A3257": {
     "bill": "A3257",
-    "stage": "committee",
-    "statusCode": "AFI",
-    "committeeCode": "AFI",
-    "lastAction": "INT 1RA REF AFI",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AHN",
+    "committeeCode": "AHN",
+    "lastAction": "REP/ACA REF AHN",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A3258": {
@@ -31456,11 +31456,11 @@
   },
   "A3596": {
     "bill": "A3596",
-    "stage": "committee",
-    "statusCode": "AFI",
-    "committeeCode": "AFI",
-    "lastAction": "INT 1RA REF AFI",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AHN",
+    "committeeCode": "AHN",
+    "lastAction": "REP REF AHN",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A3597": {
@@ -32599,11 +32599,11 @@
   },
   "A3723": {
     "bill": "A3723",
-    "stage": "committee",
-    "statusCode": "AHE",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AHE",
-    "lastAction": "INT 1RA REF AHE",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A3724": {
@@ -33886,11 +33886,11 @@
   },
   "A3866": {
     "bill": "A3866",
-    "stage": "committee",
-    "statusCode": "APS",
-    "committeeCode": "APS",
-    "lastAction": "INT 1RA REF APS",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A3867": {
@@ -37252,11 +37252,11 @@
   },
   "A4240": {
     "bill": "A4240",
-    "stage": "committee",
-    "statusCode": "AHE",
-    "committeeCode": "AHE",
-    "lastAction": "INT 1RA REF AHE",
-    "lastActionDate": "2026-02-19",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A4241": {
@@ -40853,10 +40853,10 @@
   "A4641": {
     "bill": "A4641",
     "stage": "floor",
-    "statusCode": "PBH",
+    "statusCode": "R/A",
     "committeeCode": "SCU",
-    "lastAction": "PS PBH",
-    "lastActionDate": "2026-10-22",
+    "lastAction": "CV R/A",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "A4642": {
@@ -41168,10 +41168,10 @@
   "A4676": {
     "bill": "A4676",
     "stage": "reported",
-    "statusCode": "AHE",
-    "committeeCode": "AHE",
-    "lastAction": "REP/ACA REF AHE",
-    "lastActionDate": "2026-10-15",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A4677": {
@@ -41563,11 +41563,11 @@
   },
   "A4723": {
     "bill": "A4723",
-    "stage": "reported",
-    "statusCode": "AHI",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AHI",
-    "lastAction": "REP/ACA REF AHI",
-    "lastActionDate": "2026-09-14",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A4724": {
@@ -42103,11 +42103,11 @@
   },
   "A4783": {
     "bill": "A4783",
-    "stage": "committee",
-    "statusCode": "ARP",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ARP",
-    "lastAction": "INT 1RA REF ARP",
-    "lastActionDate": "2026-03-19",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A4784": {
@@ -42688,11 +42688,11 @@
   },
   "A4848": {
     "bill": "A4848",
-    "stage": "committee",
-    "statusCode": "ARP",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ARP",
-    "lastAction": "INT 1RA REF ARP",
-    "lastActionDate": "2026-05-04",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A4849": {
@@ -43624,11 +43624,11 @@
   },
   "A4952": {
     "bill": "A4952",
-    "stage": "committee",
-    "statusCode": "ARP",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ARP",
-    "lastAction": "INT 1RA REF ARP",
-    "lastActionDate": "2026-05-07",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A4953": {
@@ -44497,11 +44497,11 @@
   },
   "A5049": {
     "bill": "A5049",
-    "stage": "committee",
-    "statusCode": "AHI",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AHI",
-    "lastAction": "INT 1RA REF AHI",
-    "lastActionDate": "2026-05-11",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5050": {
@@ -45047,10 +45047,10 @@
   "A5110": {
     "bill": "A5110",
     "stage": "reported",
-    "statusCode": "ACE",
-    "committeeCode": "ACE",
-    "lastAction": "REP/ACA REF ACE",
-    "lastActionDate": "2026-06-04",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5111": {
@@ -45875,19 +45875,19 @@
   "A5206": {
     "bill": "A5206",
     "stage": "floor",
-    "statusCode": "SED",
-    "committeeCode": "SED",
-    "lastAction": "R/S REF SED",
-    "lastActionDate": "2026-11-23",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "A5207": {
     "bill": "A5207",
     "stage": "floor",
-    "statusCode": "SED",
-    "committeeCode": "SED",
-    "lastAction": "R/S REF SED",
-    "lastActionDate": "2026-11-23",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "A5208": {
@@ -45901,11 +45901,11 @@
   },
   "A5209": {
     "bill": "A5209",
-    "stage": "reported",
-    "statusCode": "AFI",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AFI",
-    "lastAction": "REP REF AFI",
-    "lastActionDate": "2026-09-10",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5210": {
@@ -46820,10 +46820,10 @@
   "A5311": {
     "bill": "A5311",
     "stage": "reported",
-    "statusCode": "APS",
-    "committeeCode": "APS",
-    "lastAction": "REP REF APS",
-    "lastActionDate": "2026-10-15",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5312": {
@@ -47026,11 +47026,11 @@
   },
   "A5335": {
     "bill": "A5335",
-    "stage": "reported",
-    "statusCode": "ACE",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ACE",
-    "lastAction": "REP REF ACE",
-    "lastActionDate": "2026-10-15",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5336": {
@@ -47377,11 +47377,11 @@
   },
   "A5375": {
     "bill": "A5375",
-    "stage": "committee",
-    "statusCode": "AHE",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AHE",
-    "lastAction": "INT 1RA REF AHE",
-    "lastActionDate": "2026-09-10",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5376": {
@@ -47440,11 +47440,11 @@
   },
   "A5382": {
     "bill": "A5382",
-    "stage": "committee",
-    "statusCode": "AHI",
-    "committeeCode": "AHI",
-    "lastAction": "INT 1RA REF AHI",
-    "lastActionDate": "2026-09-10",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5383": {
@@ -47566,11 +47566,11 @@
   },
   "A5396": {
     "bill": "A5396",
-    "stage": "committee",
-    "statusCode": "ATU",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ATU",
-    "lastAction": "INT 1RA REF ATU",
-    "lastActionDate": "2026-09-10",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5397": {
@@ -48016,11 +48016,11 @@
   },
   "A5448": {
     "bill": "A5448",
-    "stage": "committee",
-    "statusCode": "ARP",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ARP",
-    "lastAction": "INT 1RA REF ARP",
-    "lastActionDate": "2026-09-14",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5449": {
@@ -48043,11 +48043,11 @@
   },
   "A5451": {
     "bill": "A5451",
-    "stage": "floor",
-    "statusCode": "PBH",
+    "stage": "enacted",
+    "statusCode": "APP",
     "committeeCode": "SBA",
-    "lastAction": "PS PBH",
-    "lastActionDate": "2026-10-22",
+    "lastAction": "APP",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "A5452": {
@@ -48574,11 +48574,11 @@
   },
   "A5510": {
     "bill": "A5510",
-    "stage": "committee",
-    "statusCode": "APS",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "APS",
-    "lastAction": "INT 1RA REF APS",
-    "lastActionDate": "2026-09-17",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5511": {
@@ -48637,11 +48637,11 @@
   },
   "A5517": {
     "bill": "A5517",
-    "stage": "reported",
-    "statusCode": "ACE",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ACE",
-    "lastAction": "REP REF ACE",
-    "lastActionDate": "2026-10-19",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5518": {
@@ -48952,11 +48952,11 @@
   },
   "A5552": {
     "bill": "A5552",
-    "stage": "committee",
-    "statusCode": "AHI",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AHI",
-    "lastAction": "INT 1RA REF AHI",
-    "lastActionDate": "2026-09-24",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5553": {
@@ -49402,20 +49402,20 @@
   },
   "A5602": {
     "bill": "A5602",
-    "stage": "committee",
-    "statusCode": "ATU",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ATU",
-    "lastAction": "INT 1RA REF ATU",
-    "lastActionDate": "2026-10-05",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5603": {
     "bill": "A5603",
-    "stage": "committee",
-    "statusCode": "AHO",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AHO",
-    "lastAction": "INT 1RA REF AHO",
-    "lastActionDate": "2026-10-05",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5604": {
@@ -49456,11 +49456,11 @@
   },
   "A5608": {
     "bill": "A5608",
-    "stage": "committee",
-    "statusCode": "AHI",
-    "committeeCode": "AHI",
-    "lastAction": "INT 1RA REF AHI",
-    "lastActionDate": "2026-10-15",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5609": {
@@ -49573,11 +49573,11 @@
   },
   "A5621": {
     "bill": "A5621",
-    "stage": "committee",
-    "statusCode": "ATU",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "ATU",
-    "lastAction": "INT 1RA REF ATU",
-    "lastActionDate": "2026-10-15",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5622": {
@@ -49681,11 +49681,11 @@
   },
   "A5633": {
     "bill": "A5633",
-    "stage": "committee",
-    "statusCode": "AFI",
-    "committeeCode": "AFI",
-    "lastAction": "INT 1RA REF AFI",
-    "lastActionDate": "2026-10-15",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5634": {
@@ -49708,11 +49708,11 @@
   },
   "A5636": {
     "bill": "A5636",
-    "stage": "committee",
-    "statusCode": "ATU",
-    "committeeCode": "ATU",
-    "lastAction": "INT 1RA REF ATU",
-    "lastActionDate": "2026-10-15",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5637": {
@@ -50077,11 +50077,11 @@
   },
   "A5677": {
     "bill": "A5677",
-    "stage": "committee",
-    "statusCode": "AHE",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AHE",
-    "lastAction": "INT 1RA REF AHE",
-    "lastActionDate": "2026-10-19",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5678": {
@@ -50221,20 +50221,20 @@
   },
   "A5693": {
     "bill": "A5693",
-    "stage": "committee",
-    "statusCode": "ACE",
-    "committeeCode": "ACE",
-    "lastAction": "INT 1RA REF ACE",
-    "lastActionDate": "2026-10-19",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5694": {
     "bill": "A5694",
-    "stage": "committee",
-    "statusCode": "ACE",
-    "committeeCode": "ACE",
-    "lastAction": "INT 1RA REF ACE",
-    "lastActionDate": "2026-10-19",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5695": {
@@ -50320,20 +50320,20 @@
   },
   "A5704": {
     "bill": "A5704",
-    "stage": "committee",
-    "statusCode": "AHO",
-    "committeeCode": "AHO",
-    "lastAction": "INT 1RA REF AHO",
-    "lastActionDate": "2026-10-19",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5705": {
     "bill": "A5705",
-    "stage": "committee",
-    "statusCode": "AHE",
-    "committeeCode": "AHE",
-    "lastAction": "INT 1RA REF AHE",
-    "lastActionDate": "2026-10-22",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5706": {
@@ -50581,11 +50581,11 @@
   },
   "A5733": {
     "bill": "A5733",
-    "stage": "committee",
-    "statusCode": "AHO",
+    "stage": "floor",
+    "statusCode": "2RA",
     "committeeCode": "AHO",
-    "lastAction": "INT 1RA REF AHO",
-    "lastActionDate": "2026-10-29",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5734": {
@@ -50617,11 +50617,11 @@
   },
   "A5737": {
     "bill": "A5737",
-    "stage": "committee",
-    "statusCode": "AFI",
-    "committeeCode": "AFI",
-    "lastAction": "INT 1RA REF AFI",
-    "lastActionDate": "2026-10-29",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACA REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5738": {
@@ -50959,11 +50959,11 @@
   },
   "A5775": {
     "bill": "A5775",
-    "stage": "committee",
-    "statusCode": "AFI",
-    "committeeCode": "AFI",
-    "lastAction": "INT 1RA REF AFI",
-    "lastActionDate": "2026-11-16",
+    "stage": "reported",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP/ACS REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5776": {
@@ -51337,11 +51337,11 @@
   },
   "A5817": {
     "bill": "A5817",
-    "stage": "committee",
-    "statusCode": "ASL",
-    "committeeCode": "ASL",
-    "lastAction": "INT 1RA REF ASL",
-    "lastActionDate": "2026-11-16",
+    "stage": "floor",
+    "statusCode": "2RA",
+    "committeeCode": "ARP",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5818": {
@@ -51418,344 +51418,830 @@
   },
   "A5826": {
     "bill": "A5826",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AAN",
+    "committeeCode": "AAN",
+    "lastAction": "INT 1RA REF AAN",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5827": {
     "bill": "A5827",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "reported",
+    "statusCode": "AJU",
+    "committeeCode": "AJU",
+    "lastAction": "REP/ACA REF AJU",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "A5828": {
+    "bill": "A5828",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "A5829": {
+    "bill": "A5829",
+    "stage": "committee",
+    "statusCode": "AOF",
+    "committeeCode": "AOF",
+    "lastAction": "INT 1RA REF AOF",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5830": {
+    "bill": "A5830",
+    "stage": "committee",
+    "statusCode": "AMV",
+    "committeeCode": "AMV",
+    "lastAction": "INT 1RA REF AMV",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "A5831": {
     "bill": "A5831",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AHO",
+    "committeeCode": "AHO",
+    "lastAction": "INT 1RA REF AHO",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5832": {
     "bill": "A5832",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AED",
+    "committeeCode": "AED",
+    "lastAction": "INT 1RA REF AED",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5833": {
     "bill": "A5833",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ALA",
+    "committeeCode": "ALA",
+    "lastAction": "INT 1RA REF ALA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5834": {
     "bill": "A5834",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AOF",
+    "committeeCode": "AOF",
+    "lastAction": "INT 1RA REF AOF",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5835": {
     "bill": "A5835",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AHU",
+    "committeeCode": "AHU",
+    "lastAction": "INT 1RA REF AHU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5836": {
     "bill": "A5836",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AHU",
+    "committeeCode": "AHU",
+    "lastAction": "INT 1RA REF AHU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5837": {
     "bill": "A5837",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AHU",
+    "committeeCode": "AHU",
+    "lastAction": "INT 1RA REF AHU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5838": {
     "bill": "A5838",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AHU",
+    "committeeCode": "AHU",
+    "lastAction": "INT 1RA REF AHU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5839": {
     "bill": "A5839",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AHE",
+    "committeeCode": "AHE",
+    "lastAction": "INT 1RA REF AHE",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5840": {
     "bill": "A5840",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AED",
+    "committeeCode": "AED",
+    "lastAction": "INT 1RA REF AED",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5841": {
     "bill": "A5841",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ATR",
+    "committeeCode": "ATR",
+    "lastAction": "INT 1RA REF ATR",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5842": {
     "bill": "A5842",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ACE",
+    "committeeCode": "ACE",
+    "lastAction": "INT 1RA REF ACE",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5843": {
     "bill": "A5843",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AED",
+    "committeeCode": "AED",
+    "lastAction": "INT 1RA REF AED",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5844": {
     "bill": "A5844",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AHU",
+    "committeeCode": "AHU",
+    "lastAction": "INT 1RA REF AHU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5845": {
     "bill": "A5845",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AST",
+    "committeeCode": "AST",
+    "lastAction": "INT 1RA REF AST",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5846": {
     "bill": "A5846",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AMV",
+    "committeeCode": "AMV",
+    "lastAction": "INT 1RA REF AMV",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5847": {
     "bill": "A5847",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5848": {
     "bill": "A5848",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5849": {
     "bill": "A5849",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5850": {
     "bill": "A5850",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5851": {
     "bill": "A5851",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5852": {
     "bill": "A5852",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AEN",
+    "committeeCode": "AEN",
+    "lastAction": "INT 1RA REF AEN",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5853": {
     "bill": "A5853",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ATU",
+    "committeeCode": "ATU",
+    "lastAction": "INT 1RA REF ATU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5854": {
     "bill": "A5854",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AAN",
+    "committeeCode": "AAN",
+    "lastAction": "INT 1RA REF AAN",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5855": {
     "bill": "A5855",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AAN",
+    "committeeCode": "AAN",
+    "lastAction": "INT 1RA REF AAN",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5856": {
     "bill": "A5856",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ATR",
+    "committeeCode": "ATR",
+    "lastAction": "INT 1RA REF ATR",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5857": {
     "bill": "A5857",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AHO",
+    "committeeCode": "AHO",
+    "lastAction": "INT 1RA REF AHO",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5858": {
     "bill": "A5858",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ACO",
+    "committeeCode": "ACO",
+    "lastAction": "INT 1RA REF ACO",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5859": {
     "bill": "A5859",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ACE",
+    "committeeCode": "ACE",
+    "lastAction": "INT 1RA REF ACE",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5860": {
     "bill": "A5860",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ALA",
+    "committeeCode": "ALA",
+    "lastAction": "INT 1RA REF ALA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5861": {
     "bill": "A5861",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5862": {
     "bill": "A5862",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ATG",
+    "committeeCode": "ATG",
+    "lastAction": "INT 1RA REF ATG",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5863": {
     "bill": "A5863",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ATR",
+    "committeeCode": "ATR",
+    "lastAction": "INT 1RA REF ATR",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5864": {
     "bill": "A5864",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AST",
+    "committeeCode": "AST",
+    "lastAction": "INT 1RA REF AST",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5865": {
     "bill": "A5865",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "A5866": {
     "bill": "A5866",
+    "stage": "committee",
+    "statusCode": "AMV",
+    "committeeCode": "AMV",
+    "lastAction": "INT 1RA REF AMV",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "A5867": {
+    "bill": "A5867",
+    "stage": "committee",
+    "statusCode": "ACF",
+    "committeeCode": "ACF",
+    "lastAction": "INT 1RA REF ACF",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "A5868": {
+    "bill": "A5868",
+    "stage": "committee",
+    "statusCode": "ACF",
+    "committeeCode": "ACF",
+    "lastAction": "INT 1RA REF ACF",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "A5869": {
+    "bill": "A5869",
+    "stage": "committee",
+    "statusCode": "ACF",
+    "committeeCode": "ACF",
+    "lastAction": "INT 1RA REF ACF",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "A5870": {
+    "bill": "A5870",
+    "stage": "committee",
+    "statusCode": "AED",
+    "committeeCode": "AED",
+    "lastAction": "INT 1RA REF AED",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5871": {
+    "bill": "A5871",
+    "stage": "committee",
+    "statusCode": "AED",
+    "committeeCode": "AED",
+    "lastAction": "INT 1RA REF AED",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5872": {
+    "bill": "A5872",
+    "stage": "committee",
+    "statusCode": "AED",
+    "committeeCode": "AED",
+    "lastAction": "INT 1RA REF AED",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5873": {
+    "bill": "A5873",
+    "stage": "committee",
+    "statusCode": "AEN",
+    "committeeCode": "AEN",
+    "lastAction": "INT 1RA REF AEN",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5874": {
+    "bill": "A5874",
+    "stage": "committee",
+    "statusCode": "AAN",
+    "committeeCode": "AAN",
+    "lastAction": "INT 1RA REF AAN",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5875": {
+    "bill": "A5875",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5876": {
+    "bill": "A5876",
+    "stage": "committee",
+    "statusCode": "AHE",
+    "committeeCode": "AHE",
+    "lastAction": "INT 1RA REF AHE",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5877": {
+    "bill": "A5877",
+    "stage": "committee",
+    "statusCode": "AOF",
+    "committeeCode": "AOF",
+    "lastAction": "INT 1RA REF AOF",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5878": {
+    "bill": "A5878",
+    "stage": "committee",
+    "statusCode": "AHO",
+    "committeeCode": "AHO",
+    "lastAction": "INT 1RA REF AHO",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5879": {
+    "bill": "A5879",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5880": {
+    "bill": "A5880",
+    "stage": "committee",
+    "statusCode": "AHU",
+    "committeeCode": "AHU",
+    "lastAction": "INT 1RA REF AHU",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5881": {
+    "bill": "A5881",
+    "stage": "committee",
+    "statusCode": "ARP",
+    "committeeCode": "ARP",
+    "lastAction": "INT 1RA REF ARP",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5882": {
+    "bill": "A5882",
+    "stage": "committee",
+    "statusCode": "AHE",
+    "committeeCode": "AHE",
+    "lastAction": "INT 1RA REF AHE",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5883": {
+    "bill": "A5883",
+    "stage": "committee",
+    "statusCode": "ATR",
+    "committeeCode": "ATR",
+    "lastAction": "INT 1RA REF ATR",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5884": {
+    "bill": "A5884",
+    "stage": "committee",
+    "statusCode": "AFI",
+    "committeeCode": "AFI",
+    "lastAction": "INT 1RA REF AFI",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5885": {
+    "bill": "A5885",
+    "stage": "committee",
+    "statusCode": "AHU",
+    "committeeCode": "AHU",
+    "lastAction": "INT 1RA REF AHU",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5886": {
+    "bill": "A5886",
+    "stage": "committee",
+    "statusCode": "AED",
+    "committeeCode": "AED",
+    "lastAction": "INT 1RA REF AED",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5887": {
+    "bill": "A5887",
+    "stage": "committee",
+    "statusCode": "AHO",
+    "committeeCode": "AHO",
+    "lastAction": "INT 1RA REF AHO",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5888": {
+    "bill": "A5888",
+    "stage": "committee",
+    "statusCode": "ACO",
+    "committeeCode": "ACO",
+    "lastAction": "INT 1RA REF ACO",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5889": {
+    "bill": "A5889",
+    "stage": "committee",
+    "statusCode": "AST",
+    "committeeCode": "AST",
+    "lastAction": "INT 1RA REF AST",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5890": {
+    "bill": "A5890",
+    "stage": "committee",
+    "statusCode": "AHO",
+    "committeeCode": "AHO",
+    "lastAction": "INT 1RA REF AHO",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5891": {
+    "bill": "A5891",
+    "stage": "committee",
+    "statusCode": "AHO",
+    "committeeCode": "AHO",
+    "lastAction": "INT 1RA REF AHO",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5892": {
+    "bill": "A5892",
+    "stage": "committee",
+    "statusCode": "APS",
+    "committeeCode": "APS",
+    "lastAction": "INT 1RA REF APS",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5893": {
+    "bill": "A5893",
+    "stage": "committee",
+    "statusCode": "ATU",
+    "committeeCode": "ATU",
+    "lastAction": "INT 1RA REF ATU",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5894": {
+    "bill": "A5894",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5895": {
+    "bill": "A5895",
+    "stage": "committee",
+    "statusCode": "AFI",
+    "committeeCode": "AFI",
+    "lastAction": "INT 1RA REF AFI",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5896": {
+    "bill": "A5896",
+    "stage": "committee",
+    "statusCode": "ATR",
+    "committeeCode": "ATR",
+    "lastAction": "INT 1RA REF ATR",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5897": {
+    "bill": "A5897",
+    "stage": "committee",
+    "statusCode": "AFI",
+    "committeeCode": "AFI",
+    "lastAction": "INT 1RA REF AFI",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5898": {
+    "bill": "A5898",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5899": {
+    "bill": "A5899",
+    "stage": "committee",
+    "statusCode": "AHU",
+    "committeeCode": "AHU",
+    "lastAction": "INT 1RA REF AHU",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5900": {
+    "bill": "A5900",
+    "stage": "committee",
+    "statusCode": "ATR",
+    "committeeCode": "ATR",
+    "lastAction": "INT 1RA REF ATR",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5901": {
+    "bill": "A5901",
+    "stage": "committee",
+    "statusCode": "ACE",
+    "committeeCode": "ACE",
+    "lastAction": "INT 1RA REF ACE",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5902": {
+    "bill": "A5902",
+    "stage": "committee",
+    "statusCode": "AHI",
+    "committeeCode": "AHI",
+    "lastAction": "INT 1RA REF AHI",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5903": {
+    "bill": "A5903",
+    "stage": "committee",
+    "statusCode": "AHU",
+    "committeeCode": "AHU",
+    "lastAction": "INT 1RA REF AHU",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5904": {
+    "bill": "A5904",
+    "stage": "committee",
+    "statusCode": "AHE",
+    "committeeCode": "AHE",
+    "lastAction": "INT 1RA REF AHE",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5905": {
+    "bill": "A5905",
+    "stage": "committee",
+    "statusCode": "ACO",
+    "committeeCode": "ACO",
+    "lastAction": "INT 1RA REF ACO",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5906": {
+    "bill": "A5906",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5907": {
+    "bill": "A5907",
+    "stage": "committee",
+    "statusCode": "AHN",
+    "committeeCode": "AHN",
+    "lastAction": "INT 1RA REF AHN",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5908": {
+    "bill": "A5908",
+    "stage": "committee",
+    "statusCode": "AHE",
+    "committeeCode": "AHE",
+    "lastAction": "INT 1RA REF AHE",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5909": {
+    "bill": "A5909",
+    "stage": "committee",
+    "statusCode": "AEN",
+    "committeeCode": "AEN",
+    "lastAction": "INT 1RA REF AEN",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5910": {
+    "bill": "A5910",
+    "stage": "committee",
+    "statusCode": "APS",
+    "committeeCode": "APS",
+    "lastAction": "INT 1RA REF APS",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5911": {
+    "bill": "A5911",
+    "stage": "committee",
+    "statusCode": "APS",
+    "committeeCode": "APS",
+    "lastAction": "INT 1RA REF APS",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5912": {
+    "bill": "A5912",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5913": {
+    "bill": "A5913",
+    "stage": "committee",
+    "statusCode": "AJU",
+    "committeeCode": "AJU",
+    "lastAction": "INT 1RA REF AJU",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5914": {
+    "bill": "A5914",
+    "stage": "committee",
+    "statusCode": "ACO",
+    "committeeCode": "ACO",
+    "lastAction": "INT 1RA REF ACO",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5915": {
+    "bill": "A5915",
+    "stage": "committee",
+    "statusCode": "AOF",
+    "committeeCode": "AOF",
+    "lastAction": "INT 1RA REF AOF",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5917": {
+    "bill": "A5917",
     "stage": "introduced",
     "statusCode": "",
     "committeeCode": null,
     "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "A5918": {
+    "bill": "A5918",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "ACR11": {
@@ -53119,29 +53605,29 @@
   },
   "ACR162": {
     "bill": "ACR162",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AMV",
+    "committeeCode": "AMV",
+    "lastAction": "INT 1RA REF AMV",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": false
   },
   "ACR163": {
     "bill": "ACR163",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": false
   },
   "ACR164": {
     "bill": "ACR164",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "ASL",
+    "committeeCode": "ASL",
+    "lastAction": "INT 1RA REF ASL",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": false
   },
   "AJR11": {
@@ -54872,6 +55358,24 @@
     "lastActionDate": "2026-11-16",
     "isSubstantive": false
   },
+  "AJR203": {
+    "bill": "AJR203",
+    "stage": "committee",
+    "statusCode": "ACF",
+    "committeeCode": "ACF",
+    "lastAction": "INT 1RA REF ACF",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": false
+  },
+  "AJR204": {
+    "bill": "AJR204",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": false
+  },
   "AR1": {
     "bill": "AR1",
     "stage": "floor",
@@ -56251,11 +56755,11 @@
   },
   "AR163": {
     "bill": "AR163",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-16",
+    "stage": "committee",
+    "statusCode": "AMV",
+    "committeeCode": "AMV",
+    "lastAction": "INT 1RA REF AMV",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": false
   },
   "AR250": {
@@ -57782,10 +58286,10 @@
   "S219": {
     "bill": "S219",
     "stage": "floor",
-    "statusCode": "AHO",
-    "committeeCode": "AHO",
-    "lastAction": "R/A REF AHO",
-    "lastActionDate": "2026-05-28",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S220": {
@@ -58735,11 +59239,11 @@
   },
   "S325": {
     "bill": "S325",
-    "stage": "committee",
-    "statusCode": "SEG",
-    "committeeCode": "SEG",
-    "lastAction": "INT 1RS REF SEG",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S326": {
@@ -59662,11 +60166,11 @@
   },
   "S428": {
     "bill": "S428",
-    "stage": "committee",
-    "statusCode": "SCM",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SCM",
-    "lastAction": "INT 1RS REF SCM",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S429": {
@@ -60184,11 +60688,11 @@
   },
   "S486": {
     "bill": "S486",
-    "stage": "committee",
-    "statusCode": "SED",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S487": {
@@ -65557,11 +66061,11 @@
   },
   "S1083": {
     "bill": "S1083",
-    "stage": "committee",
-    "statusCode": "SEG",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SEG",
-    "lastAction": "INT 1RS REF SEG",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "REP/SCA 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S1084": {
@@ -66502,11 +67006,11 @@
   },
   "S1188": {
     "bill": "S1188",
-    "stage": "committee",
-    "statusCode": "SLA",
-    "committeeCode": "SLA",
-    "lastAction": "INT 1RS REF SLA",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S1189": {
@@ -68293,11 +68797,11 @@
   },
   "S1387": {
     "bill": "S1387",
-    "stage": "committee",
-    "statusCode": "SCM",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SCM",
-    "lastAction": "INT 1RS REF SCM",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S1388": {
@@ -68438,10 +68942,10 @@
   "S1403": {
     "bill": "S1403",
     "stage": "floor",
-    "statusCode": "AHE",
+    "statusCode": "2RA",
     "committeeCode": "AHE",
-    "lastAction": "R/A REF AHE",
-    "lastActionDate": "2026-06-18",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S1404": {
@@ -69994,11 +70498,11 @@
   },
   "S1576": {
     "bill": "S1576",
-    "stage": "committee",
-    "statusCode": "SHH",
-    "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S1577": {
@@ -70876,11 +71380,11 @@
   },
   "S1674": {
     "bill": "S1674",
-    "stage": "committee",
-    "statusCode": "SED",
-    "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S1675": {
@@ -71947,11 +72451,11 @@
   },
   "S1793": {
     "bill": "S1793",
-    "stage": "committee",
-    "statusCode": "SED",
-    "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S1794": {
@@ -75746,10 +76250,10 @@
   "S2216": {
     "bill": "S2216",
     "stage": "floor",
-    "statusCode": "AHI",
-    "committeeCode": "AHI",
-    "lastAction": "R/A REF AHI",
-    "lastActionDate": "2026-10-29",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S2217": {
@@ -75809,10 +76313,10 @@
   "S2223": {
     "bill": "S2223",
     "stage": "committee",
-    "statusCode": "SHI",
+    "statusCode": "COMB",
     "committeeCode": "SHI",
-    "lastAction": "INT 1RS REF SHI",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "COMB/W",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S2224": {
@@ -75990,9 +76494,9 @@
     "bill": "S2243",
     "stage": "floor",
     "statusCode": "2RA",
-    "committeeCode": "AHU",
-    "lastAction": "REP/ACA 2RA",
-    "lastActionDate": "2026-09-14",
+    "committeeCode": "AHI",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S2244": {
@@ -76052,10 +76556,10 @@
   "S2250": {
     "bill": "S2250",
     "stage": "floor",
-    "statusCode": "AHE",
+    "statusCode": "2RA",
     "committeeCode": "AHE",
-    "lastAction": "R/A REF AHE",
-    "lastActionDate": "2026-10-29",
+    "lastAction": "REP/ACA 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S2251": {
@@ -76681,11 +77185,11 @@
   },
   "S2320": {
     "bill": "S2320",
-    "stage": "committee",
-    "statusCode": "SED",
-    "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S2321": {
@@ -79300,11 +79804,11 @@
   },
   "S2611": {
     "bill": "S2611",
-    "stage": "committee",
-    "statusCode": "SEG",
-    "committeeCode": "SEG",
-    "lastAction": "INT 1RS REF SEG",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S2612": {
@@ -80840,10 +81344,10 @@
   "S2782": {
     "bill": "S2782",
     "stage": "floor",
-    "statusCode": "2RA",
+    "statusCode": "AAP",
     "committeeCode": "AAP",
-    "lastAction": "REP 2RA",
-    "lastActionDate": "2026-09-17",
+    "lastAction": "RCM AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S2783": {
@@ -81595,11 +82099,11 @@
   },
   "S2866": {
     "bill": "S2866",
-    "stage": "committee",
-    "statusCode": "SHH",
-    "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-01-13",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S2867": {
@@ -86590,11 +87094,11 @@
   },
   "S3421": {
     "bill": "S3421",
-    "stage": "committee",
-    "statusCode": "SCM",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SCM",
-    "lastAction": "INT 1RS REF SCM",
-    "lastActionDate": "2026-02-09",
+    "lastAction": "REP/SCA 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S3422": {
@@ -86807,10 +87311,10 @@
   "S3445": {
     "bill": "S3445",
     "stage": "floor",
-    "statusCode": "ARP",
+    "statusCode": "2RA",
     "committeeCode": "ARP",
-    "lastAction": "R/A REF ARP",
-    "lastActionDate": "2026-06-30",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S3446": {
@@ -87130,11 +87634,11 @@
   },
   "S3481": {
     "bill": "S3481",
-    "stage": "floor",
-    "statusCode": "2RS",
+    "stage": "committee",
+    "statusCode": "SSG",
     "committeeCode": "SSG",
-    "lastAction": "REP 2RS",
-    "lastActionDate": "2026-11-30",
+    "lastAction": "INT 1RS REF SSG",
+    "lastActionDate": "2026-02-12",
     "isSubstantive": true
   },
   "S3482": {
@@ -88237,11 +88741,11 @@
   },
   "S3604": {
     "bill": "S3604",
-    "stage": "committee",
-    "statusCode": "SLA",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SLA",
-    "lastAction": "INT 1RS REF SLA",
-    "lastActionDate": "2026-02-19",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S3605": {
@@ -88750,11 +89254,11 @@
   },
   "S3661": {
     "bill": "S3661",
-    "stage": "committee",
-    "statusCode": "SHH",
-    "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-02-24",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S3662": {
@@ -92089,11 +92593,11 @@
   },
   "S4033": {
     "bill": "S4033",
-    "stage": "committee",
-    "statusCode": "SHH",
-    "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-03-19",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4034": {
@@ -92557,11 +93061,11 @@
   },
   "S4085": {
     "bill": "S4085",
-    "stage": "committee",
-    "statusCode": "SLA",
-    "committeeCode": "SLA",
-    "lastAction": "INT 1RS REF SLA",
-    "lastActionDate": "2026-05-04",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4086": {
@@ -92756,10 +93260,10 @@
   "S4107": {
     "bill": "S4107",
     "stage": "floor",
-    "statusCode": "ACE",
-    "committeeCode": "ACE",
-    "lastAction": "R/A REF ACE",
-    "lastActionDate": "2026-06-18",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4108": {
@@ -92945,10 +93449,10 @@
   "S4128": {
     "bill": "S4128",
     "stage": "floor",
-    "statusCode": "AHI",
+    "statusCode": "2RA",
     "committeeCode": "AHI",
-    "lastAction": "R/A REF AHI",
-    "lastActionDate": "2026-10-29",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4129": {
@@ -93241,11 +93745,11 @@
   },
   "S4161": {
     "bill": "S4161",
-    "stage": "committee",
-    "statusCode": "SEG",
-    "committeeCode": "SEG",
-    "lastAction": "INT 1RS REF SEG",
-    "lastActionDate": "2026-05-11",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4162": {
@@ -93826,11 +94330,11 @@
   },
   "S4226": {
     "bill": "S4226",
-    "stage": "committee",
-    "statusCode": "SEN",
-    "committeeCode": "SEN",
-    "lastAction": "INT 1RS REF SEN",
-    "lastActionDate": "2026-05-14",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4227": {
@@ -94438,20 +94942,20 @@
   },
   "S4294": {
     "bill": "S4294",
-    "stage": "committee",
-    "statusCode": "SHH",
-    "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-05-14",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4295": {
     "bill": "S4295",
-    "stage": "committee",
-    "statusCode": "SCM",
-    "committeeCode": "SCM",
-    "lastAction": "INT 1RS REF SCM",
-    "lastActionDate": "2026-05-14",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4296": {
@@ -95212,11 +95716,11 @@
   },
   "S4380": {
     "bill": "S4380",
-    "stage": "committee",
-    "statusCode": "SCM",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SCM",
-    "lastAction": "INT 1RS REF SCM",
-    "lastActionDate": "2026-06-01",
+    "lastAction": "REP/SCS 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4381": {
@@ -95347,20 +95851,20 @@
   },
   "S4395": {
     "bill": "S4395",
-    "stage": "committee",
-    "statusCode": "SHH",
-    "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-06-01",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4396": {
     "bill": "S4396",
-    "stage": "committee",
-    "statusCode": "SCM",
-    "committeeCode": "SCM",
-    "lastAction": "INT 1RS REF SCM",
-    "lastActionDate": "2026-06-01",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4397": {
@@ -95896,11 +96400,11 @@
   },
   "S4456": {
     "bill": "S4456",
-    "stage": "committee",
-    "statusCode": "SED",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-06-15",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S4457": {
@@ -96049,11 +96553,11 @@
   },
   "S4473": {
     "bill": "S4473",
-    "stage": "committee",
-    "statusCode": "SED",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-06-18",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S4474": {
@@ -96994,11 +97498,11 @@
   },
   "S4578": {
     "bill": "S4578",
-    "stage": "committee",
-    "statusCode": "SEN",
-    "committeeCode": "SEN",
-    "lastAction": "INT 1RS REF SEN",
-    "lastActionDate": "2026-09-28",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4579": {
@@ -97039,11 +97543,11 @@
   },
   "S4583": {
     "bill": "S4583",
-    "stage": "committee",
-    "statusCode": "SHH",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-09-28",
+    "lastAction": "REP/SCA 2RS",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4584": {
@@ -97471,11 +97975,11 @@
   },
   "S4631": {
     "bill": "S4631",
-    "stage": "floor",
-    "statusCode": "PBH",
+    "stage": "enacted",
+    "statusCode": "APP",
     "committeeCode": "SBA",
-    "lastAction": "PA PBH",
-    "lastActionDate": "2026-10-29",
+    "lastAction": "APP",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4632": {
@@ -97642,11 +98146,11 @@
   },
   "S4650": {
     "bill": "S4650",
-    "stage": "committee",
-    "statusCode": "SEG",
-    "committeeCode": "SEG",
-    "lastAction": "INT 1RS REF SEG",
-    "lastActionDate": "2026-10-01",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4651": {
@@ -97886,10 +98390,10 @@
   "S4677": {
     "bill": "S4677",
     "stage": "floor",
-    "statusCode": "ATU",
+    "statusCode": "2RA",
     "committeeCode": "ATU",
-    "lastAction": "R/A REF ATU",
-    "lastActionDate": "2026-10-29",
+    "lastAction": "REP 2RA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4678": {
@@ -97930,11 +98434,11 @@
   },
   "S4682": {
     "bill": "S4682",
-    "stage": "committee",
-    "statusCode": "SHH",
-    "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-10-01",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4683": {
@@ -98119,11 +98623,11 @@
   },
   "S4703": {
     "bill": "S4703",
-    "stage": "committee",
-    "statusCode": "SED",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-10-01",
+    "lastAction": "REP/SCS 2RS",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S4704": {
@@ -98236,20 +98740,20 @@
   },
   "S4716": {
     "bill": "S4716",
-    "stage": "committee",
-    "statusCode": "SED",
-    "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-10-05",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S4717": {
     "bill": "S4717",
-    "stage": "committee",
-    "statusCode": "SED",
-    "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-10-05",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S4718": {
@@ -98354,10 +98858,10 @@
   "S4729": {
     "bill": "S4729",
     "stage": "floor",
-    "statusCode": "ATU",
-    "committeeCode": "ATU",
-    "lastAction": "R/A REF ATU",
-    "lastActionDate": "2026-10-29",
+    "statusCode": "AAP",
+    "committeeCode": "AAP",
+    "lastAction": "REP REF AAP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4730": {
@@ -98983,11 +99487,11 @@
   },
   "S4799": {
     "bill": "S4799",
-    "stage": "committee",
-    "statusCode": "SCM",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SCM",
-    "lastAction": "INT 1RS REF SCM",
-    "lastActionDate": "2026-10-08",
+    "lastAction": "REP/SCA 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4800": {
@@ -99001,11 +99505,11 @@
   },
   "S4801": {
     "bill": "S4801",
-    "stage": "committee",
-    "statusCode": "SED",
-    "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-10-08",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S4802": {
@@ -99172,29 +99676,29 @@
   },
   "S4820": {
     "bill": "S4820",
-    "stage": "committee",
-    "statusCode": "SHH",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-10-15",
+    "lastAction": "REP/SCA 2RS",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4821": {
     "bill": "S4821",
-    "stage": "committee",
-    "statusCode": "SEN",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SEN",
-    "lastAction": "INT 1RS REF SEN",
-    "lastActionDate": "2026-10-15",
+    "lastAction": "REP/SCA 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4822": {
     "bill": "S4822",
-    "stage": "committee",
-    "statusCode": "SEG",
-    "committeeCode": "SEG",
-    "lastAction": "INT 1RS REF SEG",
-    "lastActionDate": "2026-10-15",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4823": {
@@ -99244,20 +99748,20 @@
   },
   "S4828": {
     "bill": "S4828",
-    "stage": "committee",
-    "statusCode": "SEG",
-    "committeeCode": "SEG",
-    "lastAction": "INT 1RS REF SEG",
-    "lastActionDate": "2026-10-15",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4829": {
     "bill": "S4829",
-    "stage": "committee",
-    "statusCode": "SHI",
-    "committeeCode": "SHI",
-    "lastAction": "INT 1RS REF SHI",
-    "lastActionDate": "2026-10-15",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4830": {
@@ -99505,11 +100009,11 @@
   },
   "S4857": {
     "bill": "S4857",
-    "stage": "committee",
-    "statusCode": "SHH",
-    "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-10-19",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4858": {
@@ -99829,20 +100333,20 @@
   },
   "S4893": {
     "bill": "S4893",
-    "stage": "committee",
-    "statusCode": "SHH",
-    "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-11-23",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S4894": {
     "bill": "S4894",
-    "stage": "committee",
-    "statusCode": "SHI",
-    "committeeCode": "SHI",
-    "lastAction": "INT 1RS REF SHI",
-    "lastActionDate": "2026-11-23",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4895": {
@@ -100279,11 +100783,11 @@
   },
   "S4943": {
     "bill": "S4943",
-    "stage": "committee",
-    "statusCode": "SCM",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SCM",
-    "lastAction": "INT 1RS REF SCM",
-    "lastActionDate": "2026-11-23",
+    "lastAction": "REP/SCA 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4944": {
@@ -100639,20 +101143,20 @@
   },
   "S4983": {
     "bill": "S4983",
-    "stage": "committee",
-    "statusCode": "SHI",
-    "committeeCode": "SHI",
-    "lastAction": "INT 1RS REF SHI",
-    "lastActionDate": "2026-11-30",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4984": {
     "bill": "S4984",
-    "stage": "committee",
-    "statusCode": "SHI",
-    "committeeCode": "SHI",
-    "lastAction": "INT 1RS REF SHI",
-    "lastActionDate": "2026-11-30",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S4985": {
@@ -100793,10 +101297,10 @@
   "S5000": {
     "bill": "S5000",
     "stage": "committee",
-    "statusCode": "SSG",
-    "committeeCode": "SSG",
-    "lastAction": "INT 1RS REF SSG",
-    "lastActionDate": "2026-11-30",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "TRANS SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5001": {
@@ -100837,47 +101341,47 @@
   },
   "S5006": {
     "bill": "S5006",
-    "stage": "committee",
-    "statusCode": "SHI",
-    "committeeCode": "SHI",
-    "lastAction": "INT 1RS REF SHI",
-    "lastActionDate": "2026-11-30",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S5007": {
     "bill": "S5007",
-    "stage": "committee",
-    "statusCode": "SEN",
-    "committeeCode": "SEN",
-    "lastAction": "INT 1RS REF SEN",
-    "lastActionDate": "2026-11-30",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S5008": {
     "bill": "S5008",
-    "stage": "committee",
-    "statusCode": "SEN",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SEN",
-    "lastAction": "INT 1RS REF SEN",
-    "lastActionDate": "2026-11-30",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S5009": {
     "bill": "S5009",
-    "stage": "committee",
-    "statusCode": "SEN",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SEN",
-    "lastAction": "INT 1RS REF SEN",
-    "lastActionDate": "2026-11-30",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S5010": {
     "bill": "S5010",
-    "stage": "committee",
-    "statusCode": "SEN",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SEN",
-    "lastAction": "INT 1RS REF SEN",
-    "lastActionDate": "2026-11-30",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S5011": {
@@ -100891,20 +101395,20 @@
   },
   "S5012": {
     "bill": "S5012",
-    "stage": "committee",
-    "statusCode": "SED",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-11-23",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S5013": {
     "bill": "S5013",
-    "stage": "committee",
-    "statusCode": "SED",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SED",
-    "lastAction": "INT 1RS REF SED",
-    "lastActionDate": "2026-11-23",
+    "lastAction": "REP/SCA 2RS",
+    "lastActionDate": "2026-11-30",
     "isSubstantive": true
   },
   "S5014": {
@@ -100918,245 +101422,596 @@
   },
   "S5015": {
     "bill": "S5015",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SLP",
+    "committeeCode": "SLP",
+    "lastAction": "INT 1RS REF SLP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5016": {
     "bill": "S5016",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SEG",
+    "committeeCode": "SEG",
+    "lastAction": "INT 1RS REF SEG",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5017": {
     "bill": "S5017",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "INT 1RS REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5018": {
     "bill": "S5018",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SEG",
+    "committeeCode": "SEG",
+    "lastAction": "INT 1RS REF SEG",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5019": {
     "bill": "S5019",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SHH",
+    "committeeCode": "SHH",
+    "lastAction": "INT 1RS REF SHH",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5020": {
     "bill": "S5020",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SSG",
+    "committeeCode": "SSG",
+    "lastAction": "INT 1RS REF SSG",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5021": {
     "bill": "S5021",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SJU",
+    "committeeCode": "SJU",
+    "lastAction": "INT 1RS REF SJU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5022": {
     "bill": "S5022",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SHH",
+    "committeeCode": "SHH",
+    "lastAction": "INT 1RS REF SHH",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5023": {
     "bill": "S5023",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "INT 1RS REF SBA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5024": {
     "bill": "S5024",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SLA",
+    "committeeCode": "SLA",
+    "lastAction": "INT 1RS REF SLA",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5025": {
     "bill": "S5025",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SEN",
+    "committeeCode": "SEN",
+    "lastAction": "INT 1RS REF SEN",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5026": {
     "bill": "S5026",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "STR",
+    "committeeCode": "STR",
+    "lastAction": "INT 1RS REF STR",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5027": {
     "bill": "S5027",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SHH",
+    "committeeCode": "SHH",
+    "lastAction": "INT 1RS REF SHH",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5028": {
     "bill": "S5028",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SHH",
+    "committeeCode": "SHH",
+    "lastAction": "INT 1RS REF SHH",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5029": {
     "bill": "S5029",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SED",
+    "committeeCode": "SED",
+    "lastAction": "INT 1RS REF SED",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5030": {
     "bill": "S5030",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SHH",
+    "committeeCode": "SHH",
+    "lastAction": "INT 1RS REF SHH",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5031": {
     "bill": "S5031",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SHH",
+    "committeeCode": "SHH",
+    "lastAction": "INT 1RS REF SHH",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5032": {
     "bill": "S5032",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S5033": {
     "bill": "S5033",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SCU",
+    "committeeCode": "SCU",
+    "lastAction": "INT 1RS REF SCU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5034": {
     "bill": "S5034",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SCU",
+    "committeeCode": "SCU",
+    "lastAction": "INT 1RS REF SCU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5035": {
     "bill": "S5035",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "STR",
+    "committeeCode": "STR",
+    "lastAction": "INT 1RS REF STR",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5036": {
     "bill": "S5036",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SEG",
+    "committeeCode": "SEG",
+    "lastAction": "INT 1RS REF SEG",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5037": {
     "bill": "S5037",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SCU",
+    "committeeCode": "SCU",
+    "lastAction": "INT 1RS REF SCU",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5038": {
     "bill": "S5038",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SLP",
+    "committeeCode": "SLP",
+    "lastAction": "INT 1RS REF SLP",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5039": {
     "bill": "S5039",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "SCU",
+    "committeeCode": "SCU",
+    "lastAction": "INT 1RS REF SCU",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5040": {
+    "bill": "S5040",
+    "stage": "floor",
+    "statusCode": "2RS",
+    "committeeCode": "SEN",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5041": {
+    "bill": "S5041",
+    "stage": "floor",
+    "statusCode": "2RS",
+    "committeeCode": "SEN",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5042": {
+    "bill": "S5042",
+    "stage": "floor",
+    "statusCode": "2RS",
+    "committeeCode": "SEN",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "S5043": {
     "bill": "S5043",
-    "stage": "introduced",
-    "statusCode": "",
-    "committeeCode": null,
-    "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "stage": "committee",
+    "statusCode": "STR",
+    "committeeCode": "STR",
+    "lastAction": "INT 1RS REF STR",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": true
   },
   "S5044": {
     "bill": "S5044",
+    "stage": "committee",
+    "statusCode": "SHH",
+    "committeeCode": "SHH",
+    "lastAction": "INT 1RS REF SHH",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5045": {
+    "bill": "S5045",
+    "stage": "reported",
+    "statusCode": "SBA",
+    "committeeCode": "SBA",
+    "lastAction": "REF SBA",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5046": {
+    "bill": "S5046",
+    "stage": "committee",
+    "statusCode": "SJU",
+    "committeeCode": "SJU",
+    "lastAction": "INT 1RS REF SJU",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5047": {
+    "bill": "S5047",
+    "stage": "committee",
+    "statusCode": "SLP",
+    "committeeCode": "SLP",
+    "lastAction": "INT 1RS REF SLP",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5048": {
+    "bill": "S5048",
+    "stage": "committee",
+    "statusCode": "SLP",
+    "committeeCode": "SLP",
+    "lastAction": "INT 1RS REF SLP",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5049": {
+    "bill": "S5049",
+    "stage": "committee",
+    "statusCode": "SLP",
+    "committeeCode": "SLP",
+    "lastAction": "INT 1RS REF SLP",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5050": {
+    "bill": "S5050",
+    "stage": "committee",
+    "statusCode": "SCM",
+    "committeeCode": "SCM",
+    "lastAction": "INT 1RS REF SCM",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5051": {
+    "bill": "S5051",
+    "stage": "committee",
+    "statusCode": "SCM",
+    "committeeCode": "SCM",
+    "lastAction": "INT 1RS REF SCM",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5052": {
+    "bill": "S5052",
+    "stage": "committee",
+    "statusCode": "SED",
+    "committeeCode": "SED",
+    "lastAction": "INT 1RS REF SED",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5053": {
+    "bill": "S5053",
+    "stage": "committee",
+    "statusCode": "SSG",
+    "committeeCode": "SSG",
+    "lastAction": "INT 1RS REF SSG",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5054": {
+    "bill": "S5054",
+    "stage": "committee",
+    "statusCode": "STR",
+    "committeeCode": "STR",
+    "lastAction": "INT 1RS REF STR",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": true
+  },
+  "S5055": {
+    "bill": "S5055",
+    "stage": "committee",
+    "statusCode": "SED",
+    "committeeCode": "SED",
+    "lastAction": "INT 1RS REF SED",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5056": {
+    "bill": "S5056",
+    "stage": "committee",
+    "statusCode": "SCU",
+    "committeeCode": "SCU",
+    "lastAction": "INT 1RS REF SCU",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5057": {
+    "bill": "S5057",
+    "stage": "committee",
+    "statusCode": "STR",
+    "committeeCode": "STR",
+    "lastAction": "INT 1RS REF STR",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5058": {
+    "bill": "S5058",
+    "stage": "committee",
+    "statusCode": "SCM",
+    "committeeCode": "SCM",
+    "lastAction": "INT 1RS REF SCM",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5059": {
+    "bill": "S5059",
+    "stage": "committee",
+    "statusCode": "SLP",
+    "committeeCode": "SLP",
+    "lastAction": "INT 1RS REF SLP",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5060": {
+    "bill": "S5060",
+    "stage": "committee",
+    "statusCode": "SCM",
+    "committeeCode": "SCM",
+    "lastAction": "INT 1RS REF SCM",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5061": {
+    "bill": "S5061",
+    "stage": "committee",
+    "statusCode": "SHH",
+    "committeeCode": "SHH",
+    "lastAction": "INT 1RS REF SHH",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5062": {
+    "bill": "S5062",
+    "stage": "committee",
+    "statusCode": "STR",
+    "committeeCode": "STR",
+    "lastAction": "INT 1RS REF STR",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5063": {
+    "bill": "S5063",
+    "stage": "committee",
+    "statusCode": "STR",
+    "committeeCode": "STR",
+    "lastAction": "INT 1RS REF STR",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5064": {
+    "bill": "S5064",
+    "stage": "committee",
+    "statusCode": "SSG",
+    "committeeCode": "SSG",
+    "lastAction": "INT 1RS REF SSG",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5065": {
+    "bill": "S5065",
+    "stage": "committee",
+    "statusCode": "SSG",
+    "committeeCode": "SSG",
+    "lastAction": "INT 1RS REF SSG",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5066": {
+    "bill": "S5066",
+    "stage": "committee",
+    "statusCode": "STR",
+    "committeeCode": "STR",
+    "lastAction": "INT 1RS REF STR",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5067": {
+    "bill": "S5067",
+    "stage": "committee",
+    "statusCode": "SCM",
+    "committeeCode": "SCM",
+    "lastAction": "INT 1RS REF SCM",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5068": {
+    "bill": "S5068",
+    "stage": "committee",
+    "statusCode": "STR",
+    "committeeCode": "STR",
+    "lastAction": "INT 1RS REF STR",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5069": {
+    "bill": "S5069",
     "stage": "introduced",
     "statusCode": "",
     "committeeCode": null,
     "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5070": {
+    "bill": "S5070",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5071": {
+    "bill": "S5071",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5072": {
+    "bill": "S5072",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5073": {
+    "bill": "S5073",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5074": {
+    "bill": "S5074",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5075": {
+    "bill": "S5075",
+    "stage": "floor",
+    "statusCode": "2RS",
+    "committeeCode": null,
+    "lastAction": "INT 1RS SWR 2RS",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5076": {
+    "bill": "S5076",
+    "stage": "committee",
+    "statusCode": "SJU",
+    "committeeCode": "SJU",
+    "lastAction": "INT 1RS REF SJU",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5077": {
+    "bill": "S5077",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5078": {
+    "bill": "S5078",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5079": {
+    "bill": "S5079",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
+    "isSubstantive": true
+  },
+  "S5080": {
+    "bill": "S5080",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": true
   },
   "SCR11": {
@@ -102295,11 +103150,11 @@
   },
   "SJR14": {
     "bill": "SJR14",
-    "stage": "committee",
-    "statusCode": "SHH",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SHH",
-    "lastAction": "INT 1RS REF SHH",
-    "lastActionDate": "2026-01-13",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-03",
     "isSubstantive": false
   },
   "SJR15": {
@@ -103654,11 +104509,29 @@
   },
   "SJR165": {
     "bill": "SJR165",
+    "stage": "committee",
+    "statusCode": "SHH",
+    "committeeCode": "SHH",
+    "lastAction": "INT 1RS REF SHH",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": false
+  },
+  "SJR166": {
+    "bill": "SJR166",
+    "stage": "committee",
+    "statusCode": "SLA",
+    "committeeCode": "SLA",
+    "lastAction": "INT 1RS REF SLA",
+    "lastActionDate": "2026-12-03",
+    "isSubstantive": false
+  },
+  "SJR167": {
+    "bill": "SJR167",
     "stage": "introduced",
     "statusCode": "",
     "committeeCode": null,
     "lastAction": "",
-    "lastActionDate": "2026-11-30",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": false
   },
   "SR11": {
@@ -104473,11 +105346,11 @@
   },
   "SR101": {
     "bill": "SR101",
-    "stage": "committee",
-    "statusCode": "SEN",
+    "stage": "floor",
+    "statusCode": "2RS",
     "committeeCode": "SEN",
-    "lastAction": "INT 1RS REF SEN",
-    "lastActionDate": "2026-05-14",
+    "lastAction": "REP 2RS",
+    "lastActionDate": "2026-12-07",
     "isSubstantive": false
   },
   "SR102": {
@@ -104605,5 +105478,50 @@
     "lastAction": "INT 1RS REF SHH",
     "lastActionDate": "2026-11-30",
     "isSubstantive": false
+  },
+  "A5919": {
+    "bill": "A5919",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": null,
+    "isSubstantive": true
+  },
+  "A5920": {
+    "bill": "A5920",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": null,
+    "isSubstantive": true
+  },
+  "A5921": {
+    "bill": "A5921",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": null,
+    "isSubstantive": true
+  },
+  "A5922": {
+    "bill": "A5922",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": null,
+    "isSubstantive": true
+  },
+  "A5923": {
+    "bill": "A5923",
+    "stage": "introduced",
+    "statusCode": "",
+    "committeeCode": null,
+    "lastAction": "",
+    "lastActionDate": null,
+    "isSubstantive": true
   }
 }
