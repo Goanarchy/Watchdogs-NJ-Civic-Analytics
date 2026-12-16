@@ -1,3 +1,4 @@
+/** Core legislative, finance, and civic analytics domain types. */
 export type BillType = "P" | "C";
 
 export type BillRelation = [bill: string, type: BillType];
