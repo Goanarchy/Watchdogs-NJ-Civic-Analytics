@@ -1,4 +1,6 @@
-# Exclude compiled/static HTML bundles from GitHub language statistics
-*.html linguist-generated=true
-**/*.html linguist-generated=true
-dist/** linguist-generated=true
+# Exclude standalone compiled HTML bundle (14 MB) and build assets from GitHub Linguist
+index.html linguist-generated=true linguist-vendored=true linguist-detectable=false
+dev.html linguist-generated=true linguist-detectable=false
+*.html linguist-generated=true linguist-detectable=false
+**/*.html linguist-generated=true linguist-detectable=false
+dist/** linguist-generated=true linguist-vendored=true
