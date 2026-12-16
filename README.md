@@ -9,10 +9,6 @@
 
 > **Client Project · Live Deployment:** Bilingual civic intelligence and legislative analytics platform built for a real client, updated automatically via GitHub Actions.
 
-| Legislative Directory & Chamber Overview | 10-Lens Super Tools Analytics Workbench |
-|---|---|
-| <img src="docs/screenshots/watchdogs-home.png" alt="Watchdogs Media Civic Lab home directory and legislative pulse" width="100%"> | <img src="docs/screenshots/watchdogs-analytics.png" alt="Watchdogs Super Tools 10-lens legislative and campaign finance analytics" width="100%"> |
-
 > **Public Live Link (Free Forever on GitHub Pages):** https://goanarchy.github.io/Watchdogs-NJ-Civic-Analytics/
 
 **Watchdogs Media · Civic Lab** (`v3.0.0`) is an independent, bilingual (**EN / ES**) civic intelligence and legislative analytics platform tracking all **120 members of the New Jersey Legislature** (40 Senators + 80 Assembly members), **40 legislative districts**, **11,475 session bills** (**11,504 NJLeg bulk bill stages**), **543 official floor roll calls**, **100% (120/120) NJ ELEC campaign finance filings**, **184 candidate promise accountability profiles**, **12 federal congressional races**, and **U.S. Census Bureau ACS 2024 5-Year socioeconomic benchmarks**.
@@ -20,6 +16,14 @@
 It compiles into both a standard static bundle (`dist/`) and a single self-contained HTML file (`index.html`) that runs directly via `file:///` with zero backend dependencies.
 
 > Independent informational civic tool. Not affiliated with the State of New Jersey, any government agency, or any political party. Developed by [Goanarchy (@goanarchy1)](https://x.com/goanarchy1).
+
+## 📸 Preview
+
+| Legislative Directory & Chamber Overview | 10-Lens Super Tools Analytics Workbench |
+| :---: | :---: |
+| ![Watchdogs Legislative Directory](docs/screenshots/watchdogs-home.png) | ![Watchdogs Super Tools Analytics](docs/screenshots/watchdogs-analytics.png) |
+
+*Live New Jersey legislative directory (120 members across 40 districts) and the 10-lens Super Tools civic and campaign-finance analytics workbench.*
 
 ---
 
