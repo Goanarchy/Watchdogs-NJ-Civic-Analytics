@@ -7,6 +7,10 @@
 [![Data Coverage](https://img.shields.io/badge/NJ%20ELEC%20Coverage-120%2F120%20Legislators-10B981)](#official-public-data-sources)
 [![Census ACS](https://img.shields.io/badge/US%20Census-ACS%202024%205--Year-a9854c)](#official-public-data-sources)
 
+| Legislative Directory & Chamber Overview | 10-Lens Super Tools Analytics Workbench |
+|---|---|
+| <img src="docs/screenshots/watchdogs-home.png" alt="Watchdogs Media Civic Lab home directory and legislative pulse" width="100%"> | <img src="docs/screenshots/watchdogs-analytics.png" alt="Watchdogs Super Tools 10-lens legislative and campaign finance analytics" width="100%"> |
+
 > **Public Live Link (Free Forever on GitHub Pages):** https://goanarchy.github.io/Watchdogs-NJ-Civic-Analytics/
 
 **Watchdogs Media · Civic Lab** (`v3.0.0`) is an independent, bilingual (**EN / ES**) civic intelligence and legislative analytics platform tracking all **120 members of the New Jersey Legislature** (40 Senators + 80 Assembly members), **40 legislative districts**, **11,475 session bills** (**11,504 NJLeg bulk bill stages**), **543 official floor roll calls**, **100% (120/120) NJ ELEC campaign finance filings**, **184 candidate promise accountability profiles**, **12 federal congressional races**, and **U.S. Census Bureau ACS 2024 5-Year socioeconomic benchmarks**.
