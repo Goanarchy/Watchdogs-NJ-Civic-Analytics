@@ -7,6 +7,8 @@
 [![Data Coverage](https://img.shields.io/badge/NJ%20ELEC%20Coverage-120%2F120%20Legislators-10B981)](#official-public-data-sources)
 [![Census ACS](https://img.shields.io/badge/US%20Census-ACS%202024%205--Year-a9854c)](#official-public-data-sources)
 
+> **Client Project · Live Deployment:** Bilingual civic intelligence and legislative analytics platform built for a real client, updated automatically via GitHub Actions.
+
 | Legislative Directory & Chamber Overview | 10-Lens Super Tools Analytics Workbench |
 |---|---|
 | <img src="docs/screenshots/watchdogs-home.png" alt="Watchdogs Media Civic Lab home directory and legislative pulse" width="100%"> | <img src="docs/screenshots/watchdogs-analytics.png" alt="Watchdogs Super Tools 10-lens legislative and campaign finance analytics" width="100%"> |
@@ -120,9 +122,10 @@ NJ Civic App/
 │   ├── data/                   # Verified JSON datasets (legislators, bills, bill-stages, votes, donors, campaign, demographics, federal)
 │   ├── lib/                    # analytics.ts, sectors.ts, effectiveness.ts, sandbox.ts, pocketbook.ts, i18n.tsx (909 EN/ES keys), csv.ts, labels.ts
 │   └── pages/                  # HomePage, DashboardPage (10-lens workbench), LegislatorPage, DistrictPage, ReportPage, VoteTrackerPage, FederalPage
-├── AUDIT_AND_ROADMAP.md        # Full v2.0 platform audit & v2.1–v3.0 technical/data roadmap
-├── NEXT_VERSION_ROADMAP.md     # Prioritized feature & data roadmap
-├── PROJECT_CONTEXT.md          # Architectural reference & schema notes
+├── docs/
+│   ├── AUDIT_AND_ROADMAP.md    # Full v2.0 platform audit & v2.1–v3.0 technical/data roadmap
+│   ├── NEXT_VERSION_ROADMAP.md # Prioritized feature & data roadmap
+│   └── PROJECT_CONTEXT.md      # Architectural reference & schema notes
 ├── RELEASE_NOTES.md            # v2.0.0 changelog
 └── LICENSE                     # MIT License · Goanarchy
 ```
