@@ -1,3 +1,4 @@
-# Exclude compiled standalone HTML bundle from GitHub language statistics
-index.html linguist-generated=true
+# Exclude compiled/static HTML bundles from GitHub language statistics
+*.html linguist-generated=true
+**/*.html linguist-generated=true
 dist/** linguist-generated=true
