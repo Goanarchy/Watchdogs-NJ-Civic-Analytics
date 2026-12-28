@@ -6238,11 +6238,11 @@
   },
   "A794": {
     "bill": "A794",
-    "stage": "floor",
-    "statusCode": "PBH",
+    "stage": "enacted",
+    "statusCode": "APP",
     "committeeCode": "SSG",
-    "lastAction": "PS PBH",
-    "lastActionDate": "2026-12-17",
+    "lastAction": "APP",
+    "lastActionDate": "2026-12-22",
     "isSubstantive": true
   },
   "A795": {
@@ -40852,11 +40852,11 @@
   },
   "A4641": {
     "bill": "A4641",
-    "stage": "floor",
-    "statusCode": "PBH",
+    "stage": "enacted",
+    "statusCode": "APP",
     "committeeCode": "SCU",
-    "lastAction": "PS PBH",
-    "lastActionDate": "2026-12-17",
+    "lastAction": "APP",
+    "lastActionDate": "2026-12-22",
     "isSubstantive": true
   },
   "A4642": {
@@ -52228,11 +52228,11 @@
   },
   "A5916": {
     "bill": "A5916",
-    "stage": "floor",
-    "statusCode": "PBH",
+    "stage": "enacted",
+    "statusCode": "APP",
     "committeeCode": "AAP",
-    "lastAction": "PS PBH",
-    "lastActionDate": "2026-12-17",
+    "lastAction": "APP",
+    "lastActionDate": "2026-12-22",
     "isSubstantive": true
   },
   "A5917": {
@@ -82207,11 +82207,11 @@
   },
   "S2782": {
     "bill": "S2782",
-    "stage": "floor",
-    "statusCode": "PBH",
+    "stage": "enacted",
+    "statusCode": "APP",
     "committeeCode": "AAP",
-    "lastAction": "PS PBH",
-    "lastActionDate": "2026-12-17",
+    "lastAction": "APP",
+    "lastActionDate": "2026-12-22",
     "isSubstantive": true
   },
   "S2783": {
@@ -97453,11 +97453,11 @@
   },
   "S4477": {
     "bill": "S4477",
-    "stage": "floor",
-    "statusCode": "PBH",
+    "stage": "enacted",
+    "statusCode": "APP",
     "committeeCode": "SBA",
-    "lastAction": "PA PBH",
-    "lastActionDate": "2026-12-17",
+    "lastAction": "APP",
+    "lastActionDate": "2026-12-22",
     "isSubstantive": true
   },
   "S4478": {
